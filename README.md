@@ -25,8 +25,8 @@ I'm an aspiring **Data Scientist** recently graduated and actively building proj
 ## 📂 Featured Projects
 | Project | Description | Tools |
 |--------|-------------|-------|
-| 🔗 [Student Dropout Early Warning]([link](https://github.com/Sheila-Asopjio/Student-Dropout-Warning)) | An end-to-end machine learning pipeline that predicts which students will withdraw before they do, using 32,593 real enrolment records and explainable AI. | Python, Machine Learning, Statistical Analysis |
-| 🔗 [DataCo Business Analytics]([link](https://github.com/Sheila-Asopjio/DataCo-Sales-Customer-Analysis-Excel-Project-)) | An Excel-based business analytics project simulating the role of a business analyst to clean, transform, and analyze  DataCo datasets entirely in Microsoft Excel then build interactive dashboards that make the insights immediately accessible to decision-makers. | Excel, Pivot Table, Dashboard |
+| 🔗 [Student Dropout Early Warning](https://github.com/Sheila-Asopjio/Student-Dropout-Warning) | An end-to-end machine learning pipeline that predicts which students will withdraw before they do, using 32,593 real enrolment records and explainable AI. | Python, Machine Learning, Statistical Analysis |
+| 🔗 [DataCo Business Analytics](https://github.com/Sheila-Asopjio/DataCo-Sales-Customer-Analysis-Excel-Project-) | An Excel-based business analytics project simulating the role of a business analyst to clean, transform, and analyze  DataCo datasets entirely in Microsoft Excel then build interactive dashboards that make the insights immediately accessible to decision-makers. | Excel, Pivot Table, Dashboard |
 
 ---
 
